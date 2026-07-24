@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <title>아현 룸싸롱 추천 가이드</title>
+  <rect width="64" height="64" rx="12" fill="hsl(278 68% 37%)"/>
+  <path d="M64 0v26L38 0Z" fill="hsl(45 68% 62%)" opacity="0.16"/>
+  <g transform="rotate(0 32 32)"><path d="M12 44 26 24l10 12 6-8 8 16Z" fill="hsl(45 68% 62%)"/><path d="M12 44 26 24l10 12" fill="none" stroke="hsl(278 24% 96%)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g>
+</svg>
