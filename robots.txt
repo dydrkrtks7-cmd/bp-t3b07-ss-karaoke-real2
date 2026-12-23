@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ahyeon-room-note.gongdeok-club.xyz/sitemap.xml
+
 Sitemap: https://ahyeon-room-note.gongdeok-club.xyz/sitemap-pages.xml
